@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+#root{
+ @apply flex justify-center items-center w-screen h-screen
+}
+
+@layer base {
+ h1, h2, h3, h4, h5, h6 {
+ @apply font-semibold text-gray-800;
+ }
+ h1 { @apply text-4xl mb-4; }
+ h2 { @apply text-3xl mb-3; }
+ button {
+ @apply bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition;
+ }
+ input, textarea, select {
+ @apply border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500;
+ }
+ a {
+ @apply text-blue-600 hover:underline;
+ }
+}
